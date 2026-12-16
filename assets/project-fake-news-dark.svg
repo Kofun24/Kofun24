@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 92" width="900" height="92" role="img" aria-label="Fake news detection: Separates real articles from fake ones using TF-IDF and tuned classifiers."><style>@media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}</style><line x1="0" y1="0.5" x2="900" y2="0.5" stroke="#3D444D"/>
   <text x="0" y="40" font-family="Charter,'Iowan Old Style','Palatino Linotype',Georgia,'DejaVu Serif',serif" font-size="24" fill="#F0F6FC">Fake news detection</text>
   <text x="0" y="68" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-size="15" fill="#9198A1">Separates real articles from fake ones using TF-IDF and tuned classifiers.</text>
-  <text x="900" y="38" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-size="15" font-weight="600" fill="#3FC1AA">NLP</text>
+  <text x="900" y="38" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-size="15" font-weight="600" fill="#F0A060">NLP</text>
   <text x="900" y="68" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-size="13" fill="#9198A1">TF-IDF, scikit-learn, Streamlit</text>
   </svg>
